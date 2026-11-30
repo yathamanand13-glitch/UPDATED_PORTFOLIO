@@ -1,0 +1,40 @@
+import type { EducationEntry } from '../types/portfolio';
+
+export const EDUCATION_ENTRIES: EducationEntry[] = [
+  {
+    id: 'edu-dnr-btech',
+    institution: 'DNR College of Engineering & Technology',
+    qualification: 'B.Tech – Computer Science Engineering',
+    period: '2023–2027',
+    scoreLabel: 'CGPA',
+    scoreValue: '8.15/10',
+    startDate: '2023',
+    endDate: '2027',
+    visible: true,
+    sortOrder: 1,
+  },
+  {
+    id: 'edu-dchrr-inter',
+    institution: 'D. Ch. R. R Junior College',
+    qualification: 'Intermediate – MPC',
+    period: '2021–2023',
+    scoreLabel: 'Percentage',
+    scoreValue: '87.4%',
+    startDate: '2021',
+    endDate: '2023',
+    visible: true,
+    sortOrder: 2,
+  },
+  {
+    id: 'edu-zph-ssc',
+    institution: 'Z. P. H. School, Kondangi',
+    qualification: 'SSC',
+    period: '2020–2021',
+    scoreLabel: 'Percentage',
+    scoreValue: '98.5%',
+    startDate: '2020',
+    endDate: '2021',
+    visible: true,
+    sortOrder: 3,
+  },
+];

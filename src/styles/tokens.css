@@ -1,0 +1,22 @@
+:root {
+  --bg-primary: #000000;
+  --bg-secondary: #101010;
+  --bg-card: #171311;
+
+  --text-primary: #FEEDCA;
+  --text-secondary: #C7BBAA;
+
+  --accent-primary: #FF2400;
+  --accent-secondary: #E34234;
+  --accent-glow: #FF4F00;
+
+  --border-hairline: rgba(254, 237, 202, 0.1);
+  --border-hairline-strong: rgba(254, 237, 202, 0.2);
+  --border-accent: rgba(255, 79, 0, 0.35);
+
+  --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+}
